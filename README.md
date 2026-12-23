@@ -14,8 +14,8 @@ I enjoy transforming complex industrial and environmental datasets into meaningf
 
 ## 👨‍💻 About Me
 
+- 🎓 MSc candidate in Industrial Chemistry for Circular Economy & Bio-Economy (Current Master's).
 - 🎓 MSc in Circular Economy Management.
-- 🎓 MSc candidate in Industrial Chemistry for Circular Economy & Bio-Economy.
 - 🏭 Background in textile manufacturing and production performance analysis.
 - 📊 Interested in Power BI, SQL and data-driven business intelligence.
 - 🌱 Focused on ESG analytics, carbon accounting, LCA and circular economy.
@@ -91,27 +91,9 @@ An end-to-end sustainability analytics project developed for a simulated $200M m
 - Evaluated operational efficiency and decarbonization opportunities.
 - Prepared a strategic executive report identifying potential annual savings of $264,000.
 
-🔗 [View My ESG Portfolio](YOUR_NOTION_PORTFOLIO_URL)
+🔗 [View My ESG Portfolio](https://app.notion.com/p/ESG-Sustainability-Decarbonization-Analysis-3d1762c8afbc80bbb869c88ba244483b)
 
 *Note: Financial and operational figures are simulated project assumptions, not actual company results.*
-
-### 3. Reverse Logistics for Circular Fashion Systems
-
-**Circular Economy | Sustainable Supply Chains | Reverse Logistics**
-
-MSc thesis focused on closed-loop circular economy models and post-consumer textile waste recovery.
-
-**Research Focus**
-- Textile waste recovery.
-- Reverse logistics systems.
-- Circular material flows.
-- Sustainable supply chain models.
-
-### 4. Blockchain-Driven Reverse Logistics in Circular Economies
-
-Co-authored published research evaluating blockchain technology for supply chain transparency, traceability and circular material flows.
-
----
 
 ## 🎓 Education
 
@@ -136,7 +118,7 @@ Co-authored published research evaluating blockchain technology for supply chain
 I'm interested in opportunities and collaborations involving industrial sustainability, environmental assessment, ESG analytics, business intelligence and sustainable supply chains.
 
 - 💼 LinkedIn: [Hasibul Hasan](https://linkedin.com/in/hasib-hasan-scc)
-- 📊 Portfolio: [Notion Portfolio](YOUR_NOTION_PORTFOLIO_URL)
+- 📊 Portfolio: [Notion Portfolio](https://app.notion.com/p/ESG-Sustainability-Decarbonization-Analysis-3d1762c8afbc80bbb869c88ba244483b)
 - 💻 GitHub: [Hasib1818](https://github.com/Hasib1818)
 
 **Turning industrial and environmental data into meaningful insights.**
