@@ -4,7 +4,7 @@
 
 **Power BI | SQL | ESG Analytics | Life Cycle Assessment | Circular Economy | Supply Chain Analytics**
 
-I'm an industrial chemistry and circular economy postgraduate with an academic background in Textile Engineering and Circular Economy Management.
+I'm an industrial chemistry and circular economy postgraduate with an academic background in Textile Engineering, Circular Economy Management and Industrial Chemistry for Sustainability.
 
 My interests lie at the intersection of industrial sustainability, environmental assessment, operational performance and data analytics.
 
