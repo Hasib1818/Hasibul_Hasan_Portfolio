@@ -95,17 +95,6 @@ An end-to-end sustainability analytics project developed for a simulated $200M m
 
 *Note: Financial and operational figures are simulated project assumptions, not actual company results.*
 
-## Featured Dashboard Previews
-
-### Order Management Control
-![Supply Chain and Logistics Dashboard](</Dashboards/SupplyChain&LogisticsDashboard.gif>)
-
-### Supply Chain & Logistics
-![Supply Chain and Logistics Dashboard](</Dashboards/SupplyChain&LogisticsDashboard.gif>)
-
-### Financial & Contract Performance
-![Financial and Contract Performance Dashboard](</Dashboards/Financial&ContractPerformanceDashboard.gif>)
-
 ## 🎓 Education
 
 - MSc Industrial Chemistry for Circular Economy & Bio-Economy — University of Naples Federico II and Politecnico di Torino.
