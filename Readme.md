@@ -74,6 +74,7 @@ An independent business case study inspired by Schneider Electric's industrial a
 - Reconciled selected SQL KPIs against Power BI results.
 
 🔗 [Explore the GitHub Repository](https://github.com/Hasib1818/order-processing-supply-chain-analytics)
+🔗 [View My ESG Portfolio]([https://app.notion.com/p/ESG-Sustainability-Decarbonization-Analysis-3d1762c8afbc80bbb869c88ba244483b])
 
 *Note: This is an independent educational project using synthetic operational and financial data. It is not affiliated with Schneider Electric.*
 
